@@ -1,13 +1,14 @@
-# Unique Commit for appsome82
+<!-- profile:generated -->
+# Hi, I'm appsome82
 
-Random data: yyyyyyyyyy
-Date: 2026-08-15
+Interested in appsome82, automation and developer experience.
 
-<!-- docs:development:d5a3ad04 -->
-## Development
+### Currently working on
 
-A clean checkout plus the checks below is usually enough to reproduce a reported issue.
+- java project
 
-- Verify the change manually when tests cannot cover it.
-- Update the documentation when the interface changes.
-<!-- /docs:development:d5a3ad04 -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=appsome82&theme=dracula&hide_border=true" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=appsome82&theme=dracula&no-frame=true&row=1&column=4" />
+
+![Profile views](https://komarev.com/ghpvc/?username=appsome82&color=CC342D)
